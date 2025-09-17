@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Giới thiệu React",
+      "image": "react-intro.png",
+      "content": "## Đây là bài viết giới thiệu về React",
+      "published": true,
+      "date": "2025-09-17"
+    },
+    {
+      "id": 2,
+      "title": "Hooks trong React",
+      "image": "react-hooks.png",
+      "content": "### useState, useEffect và custom hooks",
+      "published": false,
+      "date": "2025-09-16"
+    }
+  ]
+}
